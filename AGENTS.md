@@ -1,0 +1,1 @@
+Read the parent AGENTS.md when working in the studio workspace. Follow its reporting guide at kickoff, on material changes and after verifying results. Commit and push completed changes and verify the remote branch. Preserve unrelated edits and keep secrets and internal records private.
